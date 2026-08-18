@@ -1,0 +1,21 @@
+.DS_Store
+.idea/
+.venv/
+.superpowers/
+
+# Sorties et données de la base de lieux : reconstructibles, jamais suivies.
+moteur/lieux.sqlite
+moteur/donnees-geonames/
+moteur/recit.json
+
+# Jeux de photos d'essai : plusieurs gigaoctets, jamais dans l'historique.
+*.zip
+Ireland/
+Voyage au Vietnam*/
+
+# Tables produites par la chaîne. Elles décrivent des personnes reconnaissables
+# — âges, visages, sourires — avec l'heure et la position de chaque prise de
+# vue. Ce sont des données personnelles, et elles n'ont rien à faire dans un
+# dépôt public : c'est ce qui a imposé la réécriture de l'historique.
+moteur/album-*.json
+moteur/table-*.json
